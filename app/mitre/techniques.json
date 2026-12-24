@@ -1,0 +1,133 @@
+{
+  "dataset_version": "phishguard-local-attack-subset-v1 (ATT&CK Enterprise v15 identifiers)",
+  "source": "Technique IDs, names and tactics transcribed from the public MITRE ATT&CK Enterprise matrix. This is a hand-curated subset covering phishing-related techniques only; it is not the full ATT&CK dataset.",
+  "retrieved": "bundled with the repository - no network access required",
+  "techniques": {
+    "T1566": {
+      "name": "Phishing",
+      "tactic": "Initial Access",
+      "url": "https://attack.mitre.org/techniques/T1566/",
+      "description": "Adversaries send phishing messages to gain access to victim systems."
+    },
+    "T1566.001": {
+      "name": "Phishing: Spearphishing Attachment",
+      "tactic": "Initial Access",
+      "url": "https://attack.mitre.org/techniques/T1566/001/",
+      "description": "Adversaries send emails with a malicious attachment to gain access to victim systems."
+    },
+    "T1566.002": {
+      "name": "Phishing: Spearphishing Link",
+      "tactic": "Initial Access",
+      "url": "https://attack.mitre.org/techniques/T1566/002/",
+      "description": "Adversaries send emails containing a malicious link to gain access to victim systems."
+    },
+    "T1566.003": {
+      "name": "Phishing: Spearphishing via Service",
+      "tactic": "Initial Access",
+      "url": "https://attack.mitre.org/techniques/T1566/003/",
+      "description": "Adversaries use third-party services to send spearphishing messages."
+    },
+    "T1566.004": {
+      "name": "Phishing: Spearphishing Voice",
+      "tactic": "Initial Access",
+      "url": "https://attack.mitre.org/techniques/T1566/004/",
+      "description": "Adversaries use voice communications to elicit information or action."
+    },
+    "T1534": {
+      "name": "Internal Spearphishing",
+      "tactic": "Lateral Movement",
+      "url": "https://attack.mitre.org/techniques/T1534/",
+      "description": "Adversaries use an already-compromised internal account to phish other users in the organisation."
+    },
+    "T1598": {
+      "name": "Phishing for Information",
+      "tactic": "Reconnaissance",
+      "url": "https://attack.mitre.org/techniques/T1598/",
+      "description": "Adversaries send phishing messages to elicit sensitive information."
+    },
+    "T1598.002": {
+      "name": "Phishing for Information: Spearphishing Attachment",
+      "tactic": "Reconnaissance",
+      "url": "https://attack.mitre.org/techniques/T1598/002/",
+      "description": "Adversaries use an attachment to elicit information from the recipient."
+    },
+    "T1598.003": {
+      "name": "Phishing for Information: Spearphishing Link",
+      "tactic": "Reconnaissance",
+      "url": "https://attack.mitre.org/techniques/T1598/003/",
+      "description": "Adversaries use a link to a credential-harvesting site to elicit information."
+    },
+    "T1656": {
+      "name": "Impersonation",
+      "tactic": "Defense Evasion",
+      "url": "https://attack.mitre.org/techniques/T1656/",
+      "description": "Adversaries impersonate a trusted person, brand or organisation to persuade a victim to act."
+    },
+    "T1036": {
+      "name": "Masquerading",
+      "tactic": "Defense Evasion",
+      "url": "https://attack.mitre.org/techniques/T1036/",
+      "description": "Adversaries manipulate features of their artifacts to appear legitimate or benign."
+    },
+    "T1036.007": {
+      "name": "Masquerading: Double File Extension",
+      "tactic": "Defense Evasion",
+      "url": "https://attack.mitre.org/techniques/T1036/007/",
+      "description": "Adversaries use a double extension to disguise the true file type of an artifact."
+    },
+    "T1204.001": {
+      "name": "User Execution: Malicious Link",
+      "tactic": "Execution",
+      "url": "https://attack.mitre.org/techniques/T1204/001/",
+      "description": "Adversaries rely on a user clicking a malicious link to gain execution."
+    },
+    "T1204.002": {
+      "name": "User Execution: Malicious File",
+      "tactic": "Execution",
+      "url": "https://attack.mitre.org/techniques/T1204/002/",
+      "description": "Adversaries rely on a user opening a malicious file to gain execution."
+    },
+    "T1137": {
+      "name": "Office Application Startup",
+      "tactic": "Persistence",
+      "url": "https://attack.mitre.org/techniques/T1137/",
+      "description": "Adversaries abuse Microsoft Office features, including macros, for execution and persistence."
+    },
+    "T1027": {
+      "name": "Obfuscated Files or Information",
+      "tactic": "Defense Evasion",
+      "url": "https://attack.mitre.org/techniques/T1027/",
+      "description": "Adversaries obfuscate files or content to make detection and analysis harder."
+    },
+    "T1027.013": {
+      "name": "Obfuscated Files or Information: Encrypted/Encoded File",
+      "tactic": "Defense Evasion",
+      "url": "https://attack.mitre.org/techniques/T1027/013/",
+      "description": "Adversaries encrypt or password-protect files to evade inspection by security tooling."
+    },
+    "T1557": {
+      "name": "Adversary-in-the-Middle",
+      "tactic": "Credential Access",
+      "url": "https://attack.mitre.org/techniques/T1557/",
+      "description": "Adversaries position themselves between a user and a service to intercept credentials or session tokens."
+    },
+    "T1585.002": {
+      "name": "Establish Accounts: Email Accounts",
+      "tactic": "Resource Development",
+      "url": "https://attack.mitre.org/techniques/T1585/002/",
+      "description": "Adversaries create email accounts to use in phishing operations."
+    },
+    "T1583.001": {
+      "name": "Acquire Infrastructure: Domains",
+      "tactic": "Resource Development",
+      "url": "https://attack.mitre.org/techniques/T1583/001/",
+      "description": "Adversaries register domains, including lookalike domains, for use in operations."
+    },
+    "T1598.001": {
+      "name": "Phishing for Information: Spearphishing Service",
+      "tactic": "Reconnaissance",
+      "url": "https://attack.mitre.org/techniques/T1598/001/",
+      "description": "Adversaries use third-party services to elicit information from targets."
+    }
+  }
+}

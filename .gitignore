@@ -1,0 +1,28 @@
+# Secrets - never commit
+.env
+*.pem
+*.key
+
+# Evidence and generated output
+storage/
+models/*.joblib
+models/model_metadata.json
+!models/.gitkeep
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp

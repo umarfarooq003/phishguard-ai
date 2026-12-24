@@ -1,0 +1,8 @@
+# Optional extras. The application runs fully without any of these.
+python-whois>=0.9.4        # richer WHOIS / domain-age lookups
+extract-msg>=0.48          # Outlook .msg support
+python-magic>=0.4.27       # libmagic MIME sniffing (needs system libmagic)
+yara-python>=4.5           # optional YARA attachment scanning
+langgraph>=0.2             # LLM agent orchestration (falls back to local engine)
+langchain-openai>=0.1      # OpenAI chat model binding for LangGraph
+openai>=1.30               # OpenAI SDK
